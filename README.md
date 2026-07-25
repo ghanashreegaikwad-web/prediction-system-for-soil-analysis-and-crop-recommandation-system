@@ -1,0 +1,2 @@
+# prediction-system-for-soil-analysis-and-crop-recommandation-system
+The Prediction System for Soil Analysis and Crop Recommendation System is a machine learning-based smart agriculture project that helps farmers select the most suitable crops based on soil properties. The system analyzes important soil parameters such as pH, nitrogen (N), phosphorus (P), potassium (K),moisture and other environmental factors
